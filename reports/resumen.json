@@ -1,0 +1,11 @@
+{
+  "partidos": 47520,
+  "modelo_final": "Árbol de decisión",
+  "exactitud_cv": 0.5888,
+  "exactitud_prueba": 0.6029,
+  "aciertos_mundial": 67,
+  "exactitud_mundial": 0.6442,
+  "ari_kmeans_jerarquico": 0.672,
+  "elo_mexico_pre_mundial": 1964.7,
+  "segundos": 69
+}

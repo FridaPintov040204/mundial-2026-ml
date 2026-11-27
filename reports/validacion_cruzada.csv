@@ -1,0 +1,5 @@
+modelo,exactitud_cv,desv_cv,f1_macro_cv,usa_estilo,mejores_parametros
+Árbol de decisión,0.5887819760619573,0.010998170660113703,0.43761334867977314,False,"{'criterion': 'gini', 'max_depth': 5, 'min_samples_leaf': 300}"
+Regresión lineal,0.586575921145271,0.01256623976568302,0.4285054219379624,True,{'banda': 0.0}
+KNN,0.5854494250176014,0.013546607093206242,0.43620418453989773,False,"{'n_neighbors': 150, 'weights': 'distance'}"
+Perceptrón,0.5218493311429242,0.02399622951524462,0.4644238648398412,False,"{'alpha': 0.0001, 'penalty': None}"
